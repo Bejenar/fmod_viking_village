@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{60ecca06-f8d1-4ab0-835b-38b6957eec77}">
+		<property name="assetPath">
+			<value>SFX/Body Fall.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.6030416666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fd433315-90bd-4619-b033-4eb0d1eb8ff5}</destination>
+		</relationship>
+	</object>
+</objects>

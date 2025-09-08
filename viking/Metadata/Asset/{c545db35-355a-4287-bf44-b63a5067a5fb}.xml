@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{c545db35-355a-4287-bf44-b63a5067a5fb}">
+		<property name="assetPath">
+			<value>SFX/Waves/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fd433315-90bd-4619-b033-4eb0d1eb8ff5}</destination>
+		</relationship>
+	</object>
+</objects>

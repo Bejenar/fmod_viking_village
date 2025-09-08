@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{1f3dea76-ca22-43b8-801f-3a2aa9e88930}">
+		<property name="assetPath">
+			<value>SFX/Wheel/Wheel 4.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.3804308390022675</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{fd433315-90bd-4619-b033-4eb0d1eb8ff5}</destination>
+		</relationship>
+	</object>
+</objects>
